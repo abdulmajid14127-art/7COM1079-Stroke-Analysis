@@ -11,3 +11,5 @@ ggplot(stroke_data, aes(x = age, y = avg_glucose_level)) +
   labs(title = "Scatterplot of Age vs Average Glucose Level",
        x = "Age (years)", y = "Average Glucose Level (mg/dL)") +
   theme_minimal()
+# Statistical Test
+cor.test(stroke_data$age, stroke_data$avg_glucose_level, method = "pearson")
